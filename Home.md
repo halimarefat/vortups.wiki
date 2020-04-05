@@ -1,4 +1,4 @@
-**Welcome to the vortups module wiki!** 
+# **Welcome to the vortups module wiki!** 
 
 This is a module developed to be implemented as a part of the Matlab Reservoir Simulation Toolbox (MRST: https://www.sintef.no/projectweb/mrst/.)
 
